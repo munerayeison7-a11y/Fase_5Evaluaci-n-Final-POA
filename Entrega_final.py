@@ -1,10 +1,16 @@
+print("Nombre: YEISON ARNULFO MUNERA RODRIGUEZ")
+print("Grupo: 213022A_2204")
+print("Programa: Ingenieria en Telecomunicaciones")
+print("Codigo fuente: Python; GitHub; ")
+print("_"*50)
+
 # Matriz de sesiones
 sesiones = [
-    [101, 240, 12],
-    [102, 45, 2],
-    [103, 150, 5],
-    [104, 300, 10],
-    [105, 80, 2]
+    [1035226463, 240, 12],
+    [1035881828, 45, 3],
+    [1035877012, 150, 5],
+    [1000172351, 310, 10],
+    [90111757363, 80, 8]
 ]
 
 # Función para clasificar el compromiso
